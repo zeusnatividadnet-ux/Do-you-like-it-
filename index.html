@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Do you like the gift? 🐾</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card" id="mainCard">
+    <div id="stageLogin" class="stage">
+      <h1>What’s your name?</h1>
+      <input type="text" id="username" placeholder="Enter your name...">
+      <button id="startBtn">Start</button>
+      <p id="loginError"></p>
+    </div>
+
+    <div id="stageGame" class="stage hidden">
+      <img id="catGif" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="cat">
+      <h1 id="question"></h1>
+      <div class="buttons">
+        <button id="yes">Yes 😻</button>
+        <button id="no">No 😾</button>
+      </div>
+      <p id="message"></p>
+    </div>
+  </div>
+
+  <footer>
+    Made with ❤️ by Zeus <a href="https://github.com/YourUsername" target="_blank">YourUsername</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
